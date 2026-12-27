@@ -20,7 +20,7 @@ for (const row of document.querySelectorAll('.weeks li')) {
       player.title = `Recording of class ${row.id.replace('class-', '')}: ${title.querySelector('h2').textContent}`;
       player.allow = 'encrypted-media; fullscreen; picture-in-picture';
       player.referrerPolicy = 'strict-origin-when-cross-origin';
-      player.src = `https://www.youtube-nocookie.com/embed/${link.dataset.youtube}?rel=0`;
+      player.src = `https://www.youtube-nocookie.com/embed/${link.dataset.youtube}?rel=0&start=${link.dataset.start || 0}`;
       row.append(player);
     } else if (player) {
       player.remove();
