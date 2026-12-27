@@ -10,13 +10,15 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `leaders.html` | Leader photos and bios |
 | `contact.html` | Contact info and common questions |
 | `404.html` | Shown when a page doesn't exist |
+| `pendulum.js` | The pendulum experiment on the home page |
 | `styles.css` | Colors, fonts and layout for every page |
 | `images/` | Pictures |
 
 ## Editing
 
 - Open any `.html` file in a browser to preview it.
-- Yellow text in [brackets] still needs to be filled in. Search the project for `class="todo"` to find it all. Replace the whole `<span class="todo">...</span>`, not only the words inside.
+- Search the project for `EDIT:` to find every spot that still needs your details. Each note explains what to put there.
+- `images/share.png` is the preview picture shown when someone shares the link.
 - The header and footer are repeated in every page. If you change a menu link, change it in all of them.
 
 ## Publishing

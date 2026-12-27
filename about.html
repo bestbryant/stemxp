@@ -4,7 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | STEM XP</title>
-  <meta name="description" content="Who runs STEM XP and why we started it.">
+  <meta name="description" content="STEM XP is run by students on the Science Olympiad team at Madison West High School.">
+  <meta property="og:title" content="About | STEM XP">
+  <meta property="og:description" content="STEM XP is run by students on the Science Olympiad team at Madison West High School.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.stemxp.org/about">
+  <meta property="og:image" content="https://www.stemxp.org/images/share.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,34 +33,65 @@
   </header>
 
   <main id="main">
-    <div class="wrap page-head">
-      <h1>About us</h1>
-      <p class="lead">STEM XP is a workshop organized and taught by students.</p>
+    <div class="band green">
+      <div class="wrap">
+        <div class="words">
+          <h1>About us</h1>
+          <p class="lead">STEM XP is a workshop organized and taught by students at Madison West High School in Madison, Wisconsin.</p>
+        </div>
+        <img src="images/biology.svg" alt="" width="290" height="290">
+      </div>
     </div>
 
-    <section class="wrap two" style="padding-bottom: 72px">
-      <div class="stack">
-        <h2>Why we teach</h2>
-        <p>Science is more fun when someone who enjoys it shows you how it works. We teach the subjects we study ourselves, and we remember what it was like to learn them for the first time.</p>
-        <p><span class="todo">[Your story: when STEM XP started, who came to the first workshop, and what you want students to leave with.]</span></p>
+    <section class="section">
+      <div class="wrap two">
+        <div class="stack">
+          <h2>Why we teach</h2>
+          <p>Science is more fun when someone who enjoys it shows you how it works. We teach the subjects we study ourselves, and we remember what it was like to learn them for the first time.</p>
+          <!-- EDIT: add your story here, for example when STEM XP started and what the first workshop was like. -->
+        </div>
+        <div class="stack">
+          <h2>What we teach</h2>
+          <p>Our classes cover biology, chemistry, physics, earth science, astronomy and engineering. They’re for anyone curious about STEM, not only students who compete.</p>
+          <p><a href="classes.html">See our classes</a></p>
+        </div>
       </div>
-      <!-- To use a real photo, replace this div with: <img class="photo" src="images/workshop.jpg" alt="Describe the photo"> -->
-      <div class="photo"><span class="todo">[Workshop photo]</span></div>
     </section>
 
+    <!-- EDIT: to show a workshop photo, put it in the images folder and add this line here:
+         <div class="wrap"><img class="photo" style="aspect-ratio: 2 / 1; margin-bottom: 88px" src="images/workshop.jpg" alt="Describe the photo"></div> -->
+
     <section class="section pale">
-      <div class="wrap stack">
-        <h2>Our Science Olympiad team</h2>
-        <p>Our leaders are members of the <span class="todo">[School name]</span> Science Olympiad team. Science Olympiad is a team competition with events across biology, chemistry, physics, earth science and engineering.</p>
-        <p>Our classes aren’t only about the competition, though. They cover STEM more broadly.</p>
+      <div class="wrap two">
+        <div class="stack">
+          <h2>Our Science Olympiad team</h2>
+          <p><a href="https://www.soinc.org/">Science Olympiad</a> is a national competition where school teams take on events across science and engineering. Some are written tests, some are labs, and some involve building a device ahead of time.</p>
+          <p>Madison West’s team competes in Division C, the high school division.</p>
+        </div>
+        <div class="stack">
+          <h2>Recent team results</h2>
+          <dl class="facts">
+            <div><dt>2026</dt><dd>4th place, national tournament</dd></div>
+            <div><dt>2025</dt><dd>7th place, national tournament</dd></div>
+            <div><dt>2019</dt><dd>Wisconsin state champions</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>STEM XP is run by students on a Science Olympiad team.</p>
-      <p><a href="contact.html">Contact us</a></p>
+      <div>
+        <a class="logo" href="index.html" aria-label="STEM XP home">STEM <span>XP</span></a>
+        <p>Run by students on the Science Olympiad team at Madison West High School in Madison, Wisconsin.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="leaders.html">Leaders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
   </footer>
 </body>

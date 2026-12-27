@@ -4,7 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Classes | STEM XP</title>
-  <meta name="description" content="The science and engineering classes taught at STEM XP.">
+  <meta name="description" content="Biology, chemistry, physics, earth science, astronomy and engineering classes taught by students.">
+  <meta property="og:title" content="Classes | STEM XP">
+  <meta property="og:description" content="Biology, chemistry, physics, earth science, astronomy and engineering classes taught by students.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.stemxp.org/classes">
+  <meta property="og:image" content="https://www.stemxp.org/images/share.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,73 +33,106 @@
   </header>
 
   <main id="main">
-    <div class="wrap page-head">
-      <h1>Our classes</h1>
-      <p class="lead">Each class is taught by students who know the subject well and like talking about it.</p>
+    <div class="band gold">
+      <div class="wrap">
+        <div class="words">
+          <h1>Our classes</h1>
+          <p class="lead">Every subject starts with a good question. Take a guess, then open it to see the answer.</p>
+        </div>
+        <img src="images/chemistry.svg" alt="" width="290" height="290">
+      </div>
     </div>
 
-    <!-- To add a class, copy one <article> block and change the picture, name and text. -->
-    <div class="wrap classes">
-      <article class="class" id="biology">
-        <img src="images/biology.svg" alt="" width="200" height="200">
-        <div>
-          <h2>Biology</h2>
-          <p>How living things work, from single cells to whole ecosystems.</p>
-          <p><span class="todo">[What students do in this class]</span></p>
-        </div>
-      </article>
+    <section class="section">
+      <!-- EDIT: to add a class, copy one <article> block and change the picture, name and text. -->
+      <div class="wrap classes">
+        <article class="class" id="biology">
+          <img src="images/biology.svg" alt="" width="200" height="200">
+          <div>
+            <h2>Biology</h2>
+            <p>How living things work, from single cells to whole ecosystems.</p>
+            <details>
+              <summary>Why are leaves green?</summary>
+              <p>Leaves contain chlorophyll, which absorbs mostly red and blue light to power photosynthesis. More of the green light bounces back, and that’s the color you see.</p>
+            </details>
+          </div>
+        </article>
 
-      <article class="class" id="chemistry">
-        <img src="images/chemistry.svg" alt="" width="200" height="200">
-        <div>
-          <h2>Chemistry</h2>
-          <p>What matter is made of, and what happens when substances react.</p>
-          <p><span class="todo">[What students do in this class]</span></p>
-        </div>
-      </article>
+        <article class="class" id="chemistry">
+          <img src="images/chemistry.svg" alt="" width="200" height="200">
+          <div>
+            <h2>Chemistry</h2>
+            <p>What matter is made of, and what happens when substances react.</p>
+            <details>
+              <summary>Why does soda fizz when you open it?</summary>
+              <p>Carbon dioxide is dissolved in the soda under pressure. Opening the bottle lowers the pressure, so the gas comes back out as bubbles.</p>
+            </details>
+          </div>
+        </article>
 
-      <article class="class" id="physics">
-        <img src="images/physics.svg" alt="" width="200" height="200">
-        <div>
-          <h2>Physics</h2>
-          <p>Motion, forces and energy, and how to predict what happens next.</p>
-          <p><span class="todo">[What students do in this class]</span></p>
-        </div>
-      </article>
+        <article class="class" id="physics">
+          <img src="images/physics.svg" alt="" width="200" height="200">
+          <div>
+            <h2>Physics</h2>
+            <p>Motion, forces and energy, and how to predict what happens next.</p>
+            <details>
+              <summary>What makes a pendulum swing slower?</summary>
+              <p>A longer string. For small swings, the timing depends on length and gravity, not on the weight at the end. <a href="index.html#pendulum">Try it yourself</a>.</p>
+            </details>
+          </div>
+        </article>
 
-      <article class="class" id="earth-science">
-        <img src="images/earth-science.svg" alt="" width="200" height="200">
-        <div>
-          <h2>Earth science</h2>
-          <p>Rocks, weather and water, and how they shape the planet.</p>
-          <p><span class="todo">[What students do in this class]</span></p>
-        </div>
-      </article>
+        <article class="class" id="earth-science">
+          <img src="images/earth-science.svg" alt="" width="200" height="200">
+          <div>
+            <h2>Earth science</h2>
+            <p>Rocks, weather and water, and how they shape the planet.</p>
+            <details>
+              <summary>How can solid rock fold?</summary>
+              <p>Deep underground, rock is hot and under huge pressure. When it’s squeezed slowly over a very long time, it can bend instead of breaking.</p>
+            </details>
+          </div>
+        </article>
 
-      <article class="class" id="astronomy">
-        <img src="images/astronomy.svg" alt="" width="200" height="200">
-        <div>
-          <h2>Astronomy</h2>
-          <p>Planets, stars and galaxies, and how we study things so far away.</p>
-          <p><span class="todo">[What students do in this class]</span></p>
-        </div>
-      </article>
+        <article class="class" id="astronomy">
+          <img src="images/astronomy.svg" alt="" width="200" height="200">
+          <div>
+            <h2>Astronomy</h2>
+            <p>Planets, stars and galaxies, and how we study things so far away.</p>
+            <details>
+              <summary>Why do outer planets take longer to orbit?</summary>
+              <p>They have farther to go, and the Sun’s pull is weaker out there, so they also move more slowly. The planets in this picture follow the same rule.</p>
+            </details>
+          </div>
+        </article>
 
-      <article class="class" id="engineering">
-        <img src="images/engineering.svg" alt="" width="200" height="200">
-        <div>
-          <h2>Engineering</h2>
-          <p>Designing a structure or device, testing it, and making it better.</p>
-          <p><span class="todo">[What students do in this class]</span></p>
-        </div>
-      </article>
-    </div>
+        <article class="class" id="engineering">
+          <img src="images/engineering.svg" alt="" width="200" height="200">
+          <div>
+            <h2>Engineering</h2>
+            <p>Designing a structure or device, testing it, and making it better.</p>
+            <details>
+              <summary>Why are bridges full of triangles?</summary>
+              <p>A triangle can’t change shape unless one of its sides changes length. A square can lean over and collapse.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>STEM XP is run by students on a Science Olympiad team.</p>
-      <p><a href="contact.html">Contact us</a></p>
+      <div>
+        <a class="logo" href="index.html" aria-label="STEM XP home">STEM <span>XP</span></a>
+        <p>Run by students on the Science Olympiad team at Madison West High School in Madison, Wisconsin.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="leaders.html">Leaders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
   </footer>
 </body>

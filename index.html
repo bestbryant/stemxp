@@ -4,7 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>STEM XP | STEM classes taught by students</title>
-  <meta name="description" content="STEM XP is a student-run workshop with classes in science and engineering.">
+  <meta name="description" content="STEM classes taught by students from Madison West High School in Madison, Wisconsin.">
+  <meta property="og:title" content="STEM XP | STEM classes taught by students">
+  <meta property="og:description" content="STEM classes taught by students from Madison West High School in Madison, Wisconsin.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.stemxp.org/">
+  <meta property="og:image" content="https://www.stemxp.org/images/share.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,54 +34,83 @@
 
   <main id="main">
     <section class="wrap hero">
+      <h1>STEM classes, <br>taught by students</h1>
       <div>
-        <h1>STEM classes, <br>taught by students</h1>
-        <p class="lead">STEM XP is a student-run workshop where we teach other students the science and engineering we enjoy most.</p>
+        <p class="lead">We’re students from Madison West High School, and we teach other students the science and engineering we enjoy most.</p>
         <div class="buttons">
           <a class="button" href="classes.html">See our classes</a>
-          <a class="button plain" href="contact.html">Contact us</a>
+          <a class="button plain" href="about.html">About us</a>
         </div>
-      </div>
-      <div class="covers">
-        <a href="classes.html#biology"><img src="images/biology.svg" alt="" width="200" height="200"><span>Biology</span></a>
-        <a href="classes.html#chemistry"><img src="images/chemistry.svg" alt="" width="200" height="200"><span>Chemistry</span></a>
-        <a href="classes.html#physics"><img src="images/physics.svg" alt="" width="200" height="200"><span>Physics</span></a>
-        <a href="classes.html#earth-science"><img src="images/earth-science.svg" alt="" width="200" height="200"><span>Earth science</span></a>
-        <a href="classes.html#astronomy"><img src="images/astronomy.svg" alt="" width="200" height="200"><span>Astronomy</span></a>
-        <a href="classes.html#engineering"><img src="images/engineering.svg" alt="" width="200" height="200"><span>Engineering</span></a>
       </div>
     </section>
 
-    <section class="section pale">
-      <div class="wrap two">
+    <div class="strip">
+      <a href="classes.html#biology" style="background:#3f7a4c"><img src="images/biology.svg" alt="" width="200" height="200"><span>Biology</span></a>
+      <a href="classes.html#chemistry" style="background:#f2b134;color:#1b2a41"><img src="images/chemistry.svg" alt="" width="200" height="200"><span>Chemistry</span></a>
+      <a href="classes.html#physics" style="background:#c9431c"><img src="images/physics.svg" alt="" width="200" height="200"><span>Physics</span></a>
+      <a href="classes.html#earth-science" style="background:#1b2a41"><img src="images/earth-science.svg" alt="" width="200" height="200"><span>Earth science</span></a>
+      <a href="classes.html#astronomy" style="background:#1d2856"><img src="images/astronomy.svg" alt="" width="200" height="200"><span>Astronomy</span></a>
+      <a href="classes.html#engineering" style="background:#0c4a52"><img src="images/engineering.svg" alt="" width="200" height="200"><span>Engineering</span></a>
+    </div>
+
+    <section class="section pale" id="pendulum">
+      <div class="wrap lab">
         <div class="stack">
-          <h2>Next workshop</h2>
-          <p>Details for our next session will be posted here. Have a question before then? <a href="contact.html">Get in touch</a>.</p>
+          <h2>Does a heavier pendulum swing faster?</h2>
+          <p>Make a guess, then test it. Change one slider at a time and watch how long a full swing takes.</p>
+          <label class="slider" for="weight"><span>Weight</span><span id="weight-value">2 kg</span>
+            <input id="weight" type="range" min="1" max="8" step="1" value="2"></label>
+          <label class="slider" for="length"><span>String length</span><span id="length-value">1.0 m</span>
+            <input id="length" type="range" min="0.4" max="1.8" step="0.1" value="1"></label>
+          <p class="result" aria-live="polite">One full swing: <span id="period">2.0 seconds</span></p>
+          <div class="buttons"><button class="button plain" id="play" type="button">Pause</button></div>
         </div>
-        <dl class="facts">
-          <div><dt>When</dt><dd><span class="todo">[Date and time]</span></dd></div>
-          <div><dt>Where</dt><dd><span class="todo">[Location]</span></dd></div>
-          <div><dt>Who</dt><dd><span class="todo">[Grades or ages]</span></dd></div>
-          <div><dt>Cost</dt><dd><span class="todo">[Price, or free]</span></dd></div>
-          <div><dt>Sign up</dt><dd><span class="todo">[Link to sign-up form]</span></dd></div>
-        </dl>
+        <svg viewBox="0 0 400 340" role="img" aria-label="A swinging pendulum">
+          <g id="arm" transform="rotate(18 200 20)">
+            <line id="string" x1="200" y1="20" x2="200" y2="170" stroke="#1b2a41" stroke-width="3"/>
+            <circle id="bob" cx="200" cy="170" r="16" fill="#c9431c"/>
+          </g>
+          <rect x="140" y="12" width="120" height="10" fill="#1b2a41"/>
+        </svg>
       </div>
     </section>
 
     <section class="section">
-      <div class="wrap stack">
-        <h2>Who we are</h2>
-        <p>We’re students on a Science Olympiad team. We spend a lot of our time studying, building and experimenting, and STEM XP is how we share that with more people.</p>
-        <p><a href="about.html">More about us</a> or <a href="leaders.html">meet the leaders</a></p>
+      <div class="wrap two">
+        <div class="stack">
+          <h2>Who we are</h2>
+          <p>We’re on the Science Olympiad team at Madison West, where we spend a lot of our time studying, building and experimenting. STEM XP is how we share that with more people.</p>
+          <p>You don’t need to know anything about Science Olympiad to join a class.</p>
+          <p><a href="about.html">More about us</a></p>
+        </div>
+        <div class="stack">
+          <h2>Next workshop</h2>
+          <!-- EDIT: replace each "To be announced" when you have the details.
+               Sign-up link: <a href="https://your-form-link">Sign-up form</a> -->
+          <dl class="facts">
+            <div><dt>Date</dt><dd>To be announced</dd></div>
+            <div><dt>Location</dt><dd>To be announced</dd></div>
+            <div><dt>Sign up</dt><dd>To be announced</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>STEM XP is run by students on a Science Olympiad team.</p>
-      <p><a href="contact.html">Contact us</a></p>
+      <div>
+        <a class="logo" href="index.html" aria-label="STEM XP home">STEM <span>XP</span></a>
+        <p>Run by students on the Science Olympiad team at Madison West High School in Madison, Wisconsin.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="leaders.html">Leaders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
   </footer>
+  <script src="pendulum.js"></script>
 </body>
 </html>
