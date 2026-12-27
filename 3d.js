@@ -2,7 +2,22 @@
 // People who prefer reduced motion, or whose browser can't do 3D, see a still picture instead.
 const canvases = [...document.querySelectorAll('canvas[data-scene]')];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
+let paused = localStorage.getItem('paused') === 'yes';
+if (document.querySelector('.sheets') && !calm) pauseButton();
 if (canvases.length && !calm) start(canvases).catch((error) => console.warn('3D is off:', error.message));
+
+// The button in the footer stops and starts everything that moves.
+function pauseButton() {
+  const button = document.getElementById('motion');
+  if (!button || !button.hidden) return;
+  const update = () => {
+    button.textContent = paused ? 'Play animations' : 'Pause animations';
+    document.documentElement.classList.toggle('paused', paused);
+  };
+  button.hidden = false;
+  update();
+  button.addEventListener('click', () => { paused = !paused; localStorage.setItem('paused', paused ? 'yes' : 'no'); update(); });
+}
 
 async function setup() {
   const [THREE, { MODELS }] = await Promise.all([import('./vendor/three.min.js'), import('./models.js')]);
@@ -52,7 +67,7 @@ async function setup() {
 
 async function start(list) {
   const { make, draw } = await setup();
-  let paused = localStorage.getItem('paused') === 'yes', time = 0, last = 0, slow = 0, detail = Math.min(devicePixelRatio, 2);
+  let time = 0, last = 0, slow = 0, detail = Math.min(devicePixelRatio, 2);
   const items = list.map((canvas) => ({ canvas, view: null, visible: false, dirty: true, x: 0, y: 0, tx: 0, ty: 0 }));
 
   const watcher = new IntersectionObserver((entries) => {
@@ -83,13 +98,7 @@ async function start(list) {
   }
   addEventListener('resize', () => items.forEach((i) => { i.dirty = true; }));
 
-  const button = document.getElementById('motion');
-  if (button) {
-    const label = () => { button.textContent = paused ? 'Play animations' : 'Pause animations'; };
-    button.hidden = false;
-    label();
-    button.addEventListener('click', () => { paused = !paused; localStorage.setItem('paused', paused ? 'yes' : 'no'); label(); });
-  }
+  pauseButton();
 
   requestAnimationFrame(function frame(now) {
     const step = last ? now - last : 16;

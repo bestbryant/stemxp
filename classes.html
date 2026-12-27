@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Classes | STEM XP</title>
-  <meta name="description" content="Biology, chemistry, physics, earth science, astronomy and engineering classes taught by students.">
+  <meta name="description" content="A full thermodynamics course with notes and homework, plus biology, chemistry, physics, earth science, astronomy and engineering.">
   <meta property="og:title" content="Classes | STEM XP">
-  <meta property="og:description" content="Biology, chemistry, physics, earth science, astronomy and engineering classes taught by students.">
+  <meta property="og:description" content="A full thermodynamics course with notes and homework, plus biology, chemistry, physics, earth science, astronomy and engineering.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.stemxp.org/classes">
   <meta property="og:image" content="https://www.stemxp.org/images/share.png">
@@ -33,23 +33,39 @@
   </header>
 
   <main id="main">
-    <div class="band">
+    <div class="band slim">
       <div class="wrap">
-        <div class="words">
-          <h1>Our classes</h1>
-          <p class="lead">Every subject starts with a good question. Take a guess, then open it to see the answer.</p>
-        </div>
-        <div class="art"><img src="images/flask.webp" alt=""><canvas data-scene="flask" data-drag aria-hidden="true"></canvas></div>
+        <h1>Our classes</h1>
       </div>
     </div>
 
+    <section class="course" id="thermodynamics">
+      <div class="wrap">
+        <div class="words">
+          <h2>Thermo&shy;dynamics</h2>
+          <p class="lead">Take the whole course for free. We taught it in summer 2026, and the notes and homework are all here.</p>
+          <ul>
+            <li>Five classes, from the ideal gas law to thermal radiation</li>
+            <li>Notes with worked examples</li>
+            <li>25 homework problems, with solutions to the first 15</li>
+          </ul>
+          <p class="buttons"><a class="button" href="thermodynamics.html">Start the course</a></p>
+        </div>
+        <a class="sheets-link" href="thermodynamics.html" tabindex="-1" aria-hidden="true"><div class="sheets" aria-hidden="true"><img src="images/sheet-cycle.webp" alt="" width="640" height="828"><img src="images/sheet-radiation.webp" alt="" width="640" height="828"><img src="images/sheet-engine.webp" alt="" width="640" height="828"><img src="images/sheet-processes.webp" alt="" width="640" height="828"></div></a>
+      </div>
+    </section>
+
     <section class="section">
+      <div class="wrap subjects">
+        <h2>Subjects we teach</h2>
+        <p class="lead">Each one starts with a good question. Take a guess, then open it to see the answer.</p>
+      </div>
       <!-- EDIT: to add a class, copy one <article> block and change the picture, name and text. -->
       <div class="wrap classes">
         <article class="class" id="biology">
           <div class="art" style="background: #0a6b50"><img src="images/plant.webp" alt=""><canvas data-scene="plant" data-drag aria-hidden="true"></canvas></div>
           <div>
-            <h2>Biology</h2>
+            <h3>Biology</h3>
             <p>How living things work, from single cells to whole ecosystems.</p>
             <details>
               <summary>Why are leaves green?</summary>
@@ -61,7 +77,7 @@
         <article class="class" id="chemistry">
           <div class="art" style="background: #a9f0c8"><img src="images/flask.webp" alt=""><canvas data-scene="flask" data-drag aria-hidden="true"></canvas></div>
           <div>
-            <h2>Chemistry</h2>
+            <h3>Chemistry</h3>
             <p>What matter is made of, and what happens when substances react.</p>
             <details>
               <summary>Why does soda fizz when you open it?</summary>
@@ -73,7 +89,7 @@
         <article class="class" id="physics">
           <div class="art" style="background: #d5efff"><img src="images/cradle.webp" alt=""><canvas data-scene="cradle" data-drag aria-hidden="true"></canvas></div>
           <div>
-            <h2>Physics</h2>
+            <h3>Physics</h3>
             <p>Motion, forces and energy, and how to predict what happens next.</p>
             <details>
               <summary>What makes a pendulum swing slower?</summary>
@@ -85,7 +101,7 @@
         <article class="class" id="earth-science">
           <div class="art" style="background: #0b8f69"><img src="images/strata.webp" alt=""><canvas data-scene="strata" data-drag aria-hidden="true"></canvas></div>
           <div>
-            <h2>Earth science</h2>
+            <h3>Earth science</h3>
             <p>Rocks, weather and water, and how they shape the planet.</p>
             <details>
               <summary>How can solid rock fold?</summary>
@@ -97,7 +113,7 @@
         <article class="class" id="astronomy">
           <div class="art" style="background: #12236e"><img src="images/solar.webp" alt=""><canvas data-scene="solar" data-drag aria-hidden="true"></canvas></div>
           <div>
-            <h2>Astronomy</h2>
+            <h3>Astronomy</h3>
             <p>Planets, stars and galaxies, and how we study things so far away.</p>
             <details>
               <summary>Why do outer planets take longer to orbit?</summary>
@@ -109,7 +125,7 @@
         <article class="class" id="engineering">
           <div class="art" style="background: #63bdff"><img src="images/bridge.webp" alt=""><canvas data-scene="bridge" data-drag aria-hidden="true"></canvas></div>
           <div>
-            <h2>Engineering</h2>
+            <h3>Engineering</h3>
             <p>Designing a structure or device, testing it, and making it better.</p>
             <details>
               <summary>Why are bridges full of triangles?</summary>
@@ -120,13 +136,6 @@
       </div>
     </section>
 
-    <section class="section pale" id="materials">
-      <div class="wrap stack">
-        <h2>Try a full class: thermodynamics</h2>
-        <p>Our summer 2026 class covered heat, work, entropy and engines. All five homework sets are free to download.</p>
-        <p><a class="button" href="thermodynamics.html">See the homework</a></p>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">

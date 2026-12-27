@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thermodynamics | STEM XP</title>
-  <meta name="description" content="Homework from the summer 2026 thermodynamics class, free to download and try.">
+  <meta name="description" content="Free notes and homework from our summer 2026 thermodynamics class.">
   <meta property="og:title" content="Thermodynamics | STEM XP">
-  <meta property="og:description" content="Homework from the summer 2026 thermodynamics class, free to download and try.">
+  <meta property="og:description" content="Free notes and homework from our summer 2026 thermodynamics class.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.stemxp.org/thermodynamics">
   <meta property="og:image" content="https://www.stemxp.org/images/share.png">
@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Jost:wght@600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="sky">
+<body class="deep">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -39,40 +39,40 @@
           <h1>Thermo&shy;dynamics</h1>
           <p class="lead">Heat, work, entropy and engines. Bryant Yu taught this class in summer 2026.</p>
         </div>
-        <div class="art"><img src="images/cradle.webp" alt=""><canvas data-scene="cradle" data-drag aria-hidden="true"></canvas></div>
+        <div class="art"><div class="sheets" aria-hidden="true"><img src="images/sheet-cycle.webp" alt="" width="640" height="828"><img src="images/sheet-radiation.webp" alt="" width="640" height="828"><img src="images/sheet-engine.webp" alt="" width="640" height="828"><img src="images/sheet-processes.webp" alt="" width="640" height="828"></div></div>
       </div>
     </div>
 
     <section class="section">
-      <div class="wrap two">
+      <div class="wrap">
         <div class="stack">
-          <h2>Homework</h2>
-          <p>Each set has five problems and goes with one week of the class. They build on each other, so start with Homework 1.</p>
-          <p>Algebra is enough for most of the first set. Later sets use some calculus.</p>
+          <p class="lead">Read the notes for a class, then try its homework. Each set has five problems.</p>
+          <p>The notes for classes 2, 3 and 4 end with solutions to the homework before them, so try the problems first. You’ll need algebra and some basic calculus.</p>
         </div>
-        <!-- EDIT: to add a homework, put the PDF in the files folder, then copy one <li> block. -->
-        <ul class="files">
-          <li>
-            <div><h3>Homework 1</h3><p>Ideal gases, density, heat capacity and units</p></div>
-            <a class="button plain" href="files/thermo-homework-1.pdf" aria-label="Open Homework 1 (PDF, 1 page, typed)">Open PDF</a>
+        <!-- EDIT: to add a recording, upload it to YouTube, then add this next to the Notes button:
+             <a class="button" href="https://youtu.be/YOUR-VIDEO">Video</a> -->
+        <ol class="weeks">
+          <li id="class-1">
+            <div><h2>Units, heat and the laws of thermodynamics</h2><p>Ideal gases, heat capacity, and the first and second laws.</p></div>
+            <p class="links"><a class="button" href="files/thermo-notes-1.pdf" aria-label="Class 1 notes (PDF)">Notes</a><a class="button plain" href="files/thermo-homework-1.pdf" aria-label="Homework 1 (PDF)">Homework 1</a></p>
           </li>
-          <li>
-            <div><h3>Homework 2</h3><p>Work and heat in P–V cycles, and why C<sub>p</sub> = C<sub>v</sub> + nR</p></div>
-            <a class="button plain" href="files/thermo-homework-2.pdf" aria-label="Open Homework 2 (PDF, 1 page, handwritten)">Open PDF</a>
+          <li id="class-2">
+            <div><h2>Processes and cycles</h2><p>Isothermal, adiabatic, isobaric and isochoric processes, and the work done in a cycle.</p></div>
+            <p class="links"><a class="button" href="files/thermo-notes-2.pdf" aria-label="Class 2 notes (PDF)">Notes</a><a class="button plain" href="files/thermo-homework-2.pdf" aria-label="Homework 2 (PDF)">Homework 2</a></p>
           </li>
-          <li>
-            <div><h3>Homework 3</h3><p>Degrees of freedom, molecule speeds, entropy and engine efficiency</p></div>
-            <a class="button plain" href="files/thermo-homework-3.pdf" aria-label="Open Homework 3 (PDF, 2 pages, handwritten)">Open PDF</a>
+          <li id="class-3">
+            <div><h2>Heat capacity and entropy</h2><p>Why different gases store heat differently, and how entropy changes.</p></div>
+            <p class="links"><a class="button" href="files/thermo-notes-3.pdf" aria-label="Class 3 notes (PDF)">Notes</a><a class="button plain" href="files/thermo-homework-3.pdf" aria-label="Homework 3 (PDF)">Homework 3</a></p>
           </li>
-          <li>
-            <div><h3>Homework 4</h3><p>Refrigerators, free energy, phase diagrams and the Clausius inequality</p></div>
-            <a class="button plain" href="files/thermo-homework-4.pdf" aria-label="Open Homework 4 (PDF, 2 pages, handwritten)">Open PDF</a>
+          <li id="class-4">
+            <div><h2>Free energy, engines and refrigerators</h2><p>Enthalpy, Gibbs free energy, and the best efficiency an engine can have.</p></div>
+            <p class="links"><a class="button" href="files/thermo-notes-4.pdf" aria-label="Class 4 notes (PDF)">Notes</a><a class="button plain" href="files/thermo-homework-4.pdf" aria-label="Homework 4 (PDF)">Homework 4</a></p>
           </li>
-          <li>
-            <div><h3>Homework 5</h3><p>Thermal radiation, from heated plates to the temperature of the Earth</p></div>
-            <a class="button plain" href="files/thermo-homework-5.pdf" aria-label="Open Homework 5 (PDF, 1 page, handwritten)">Open PDF</a>
+          <li id="class-5">
+            <div><h2>Thermal radiation</h2><p>From heated plates to the temperature of the Earth. This class has homework only.</p></div>
+            <p class="links"><a class="button plain" href="files/thermo-homework-5.pdf" aria-label="Homework 5 (PDF)">Homework 5</a></p>
           </li>
-        </ul>
+        </ol>
       </div>
     </section>
   </main>

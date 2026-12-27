@@ -1,2 +1,6 @@
 .DS_Store
 .vercel
+# Class recordings stay out of the public repo
+*.mp4
+*.mov
+*.m4a
