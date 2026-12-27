@@ -8,6 +8,7 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `about.html` | About us |
 | `classes.html` | Class list |
 | `thermodynamics.html` | Thermodynamics course: notes, homework and recordings |
+| `math.html` | Competition math class: recordings and slides |
 | `leaders.html` | Leader photos and bios |
 | `contact.html` | Contact info and common questions |
 | `404.html` | Shown when a page doesn't exist |
@@ -19,8 +20,8 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `vendor/` | three.js, the 3D library (MIT license) |
 | `styles.css` | Colors, fonts and layout for every page |
 | `images/` | Pictures |
-| `files/` | Notes and homework PDFs |
-| `videos/` | Class recordings, with students' faces blurred |
+| `files/` | Notes, slides and homework PDFs |
+| `videos/` | Thermodynamics recordings, with students' faces blurred (the math ones are on YouTube) |
 
 ## Editing
 
