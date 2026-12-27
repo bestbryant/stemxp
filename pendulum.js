@@ -18,8 +18,11 @@
     el('length-value').textContent = meters.toFixed(1) + ' m';
     el('weight-value').textContent = kilos + ' kg';
     el('period').textContent = period.toFixed(1) + ' seconds';
+    draw();
   }
   function draw() {
+    // models.js reads this to draw the 3D version.
+    window.pendulum = { meters: Number(lengthInput.value), kilos: Number(weightInput.value), angle: MAX_ANGLE * Math.PI / 180 * Math.cos(phase) };
     arm.setAttribute('transform', `rotate(${(MAX_ANGLE * Math.cos(phase)).toFixed(3)} 200 ${TOP})`);
   }
   function frame(now) {
@@ -38,6 +41,6 @@
     label();
     if (playing) requestAnimationFrame(frame);
   });
-  update(); draw(); label();
+  update(); label();
   requestAnimationFrame(frame);
 })();

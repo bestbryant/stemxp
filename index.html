@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Jost:wght@600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="blue home">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -33,24 +33,27 @@
   </header>
 
   <main id="main">
-    <section class="wrap hero">
-      <h1>STEM classes, <br>taught by students</h1>
-      <div>
-        <p class="lead">We’re students from Madison West High School, and we teach other students the science and engineering we enjoy most.</p>
-        <div class="buttons">
-          <a class="button" href="classes.html">See our classes</a>
-          <a class="button plain" href="about.html">About us</a>
+    <section class="hero">
+      <div class="wrap">
+        <div class="art"><img src="images/world.webp" alt=""><canvas data-scene="world" data-drag role="img" aria-label="A small planet with a slice cut out to show the layers inside. Drag to turn it."></canvas></div>
+        <div class="words">
+          <h1>STEM classes, taught by students</h1>
+          <p class="lead">We’re students from Madison West High School, and we teach other students the science and engineering we enjoy most.</p>
+          <div class="buttons">
+            <a class="button" href="classes.html">See our classes</a>
+            <a class="button plain" href="about.html">About us</a>
+          </div>
         </div>
       </div>
     </section>
 
     <div class="strip">
-      <a href="classes.html#biology" style="background:#3f7a4c"><img src="images/biology.svg" alt="" width="200" height="200"><span>Biology</span></a>
-      <a href="classes.html#chemistry" style="background:#f2b134;color:#1b2a41"><img src="images/chemistry.svg" alt="" width="200" height="200"><span>Chemistry</span></a>
-      <a href="classes.html#physics" style="background:#c9431c"><img src="images/physics.svg" alt="" width="200" height="200"><span>Physics</span></a>
-      <a href="classes.html#earth-science" style="background:#1b2a41"><img src="images/earth-science.svg" alt="" width="200" height="200"><span>Earth science</span></a>
-      <a href="classes.html#astronomy" style="background:#1d2856"><img src="images/astronomy.svg" alt="" width="200" height="200"><span>Astronomy</span></a>
-      <a href="classes.html#engineering" style="background:#0c4a52"><img src="images/engineering.svg" alt="" width="200" height="200"><span>Engineering</span></a>
+      <a href="classes.html#biology" style="background: #0a6b50"><div class="art"><img src="images/plant.webp" alt=""><canvas data-scene="plant" aria-hidden="true"></canvas></div><span>Biology</span></a>
+      <a href="classes.html#chemistry" class="dark" style="background: #a9f0c8"><div class="art"><img src="images/flask.webp" alt=""><canvas data-scene="flask" aria-hidden="true"></canvas></div><span>Chemistry</span></a>
+      <a href="classes.html#physics" class="dark" style="background: #d5efff"><div class="art"><img src="images/cradle.webp" alt=""><canvas data-scene="cradle" aria-hidden="true"></canvas></div><span>Physics</span></a>
+      <a href="classes.html#earth-science" style="background: #0b8f69"><div class="art"><img src="images/strata.webp" alt=""><canvas data-scene="strata" aria-hidden="true"></canvas></div><span>Earth science</span></a>
+      <a href="classes.html#astronomy" style="background: #12236e"><div class="art"><img src="images/solar.webp" alt=""><canvas data-scene="solar" aria-hidden="true"></canvas></div><span>Astronomy</span></a>
+      <a href="classes.html#engineering" class="dark" style="background: #63bdff"><div class="art"><img src="images/bridge.webp" alt=""><canvas data-scene="bridge" aria-hidden="true"></canvas></div><span>Engineering</span></a>
     </div>
 
     <section class="section pale" id="pendulum">
@@ -65,13 +68,16 @@
           <p class="result" aria-live="polite">One full swing: <span id="period">2.0 seconds</span></p>
           <div class="buttons"><button class="button plain" id="play" type="button">Pause</button></div>
         </div>
-        <svg viewBox="0 0 400 340" role="img" aria-label="A swinging pendulum">
-          <g id="arm" transform="rotate(18 200 20)">
-            <line id="string" x1="200" y1="20" x2="200" y2="170" stroke="#1b2a41" stroke-width="3"/>
-            <circle id="bob" cx="200" cy="170" r="16" fill="#c9431c"/>
-          </g>
-          <rect x="140" y="12" width="120" height="10" fill="#1b2a41"/>
-        </svg>
+        <div class="art" role="img" aria-label="A swinging pendulum">
+          <svg viewBox="0 0 400 340">
+            <g id="arm" transform="rotate(18 200 20)">
+              <line id="string" x1="200" y1="20" x2="200" y2="170" stroke="#fff" stroke-width="3"/>
+              <circle id="bob" cx="200" cy="170" r="16" fill="#a9f0c8"/>
+            </g>
+            <rect x="140" y="12" width="120" height="10" fill="#fff"/>
+          </svg>
+          <canvas data-scene="lab" aria-hidden="true"></canvas>
+        </div>
       </div>
     </section>
 
@@ -102,6 +108,7 @@
       <div>
         <a class="logo" href="index.html" aria-label="STEM XP home">STEM <span>XP</span></a>
         <p>Run by students on the Science Olympiad team at Madison West High School in Madison, Wisconsin.</p>
+        <button id="motion" type="button" hidden>Pause animations</button>
       </div>
       <nav aria-label="Footer">
         <a href="about.html">About</a>
@@ -112,5 +119,6 @@
     </div>
   </footer>
   <script src="pendulum.js"></script>
+  <script type="module" src="3d.js"></script>
 </body>
 </html>
