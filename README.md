@@ -10,6 +10,7 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `leaders.html` | Leader photos and bios |
 | `contact.html` | Contact info and common questions |
 | `404.html` | Shown when a page doesn't exist |
+| `leaders.js` | Opens and closes the bios on the leaders page |
 | `pendulum.js` | The pendulum experiment on the home page |
 | `models.js` | The 3D models and their colors |
 | `3d.js` | Draws the 3D models on the page |

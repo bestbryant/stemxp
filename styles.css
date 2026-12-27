@@ -152,10 +152,28 @@ canvas[data-drag]:active { cursor: grabbing; }
 
 /* Leaders and photos */
 .photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
-.leaders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 36px; }
-.leaders h2 { margin-top: 18px; font-size: 1.6rem; }
-.leaders .role { margin-top: 4px; color: var(--ink); font-weight: 700; }
-.leaders .role + p { margin-top: 8px; }
+.leaders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 36px; align-items: start; }
+.leaders h2 { margin-top: 20px; font-size: 1.75rem; }
+.leaders .role { margin-top: 6px; color: var(--ink); font-weight: 700; line-height: 1.4; }
+.leaders .role + p { margin-top: 10px; }
+.soon { display: grid; place-items: center; aspect-ratio: 4 / 5; padding: 24px; background: var(--pale); border-radius: 14px; color: var(--ink); font: 600 1.4rem/1.3 var(--heading); text-align: center; }
+
+/* The photo flips on hover, and stays flipped while the bio is open */
+.flip { perspective: 1200px; cursor: pointer; }
+.flip-inner { position: relative; aspect-ratio: 4 / 5; transform-style: preserve-3d; transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1); }
+.flip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.flip .back { transform: rotateY(180deg); }
+.leader.open .flip-inner { transform: rotateY(180deg); }
+@media (hover: hover) { .flip:hover .flip-inner { transform: rotateY(180deg); } }
+
+/* leaders.js adds "closed" so the full bio still shows if scripts are off */
+.bio { display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.45s ease, visibility 0.45s; }
+.bio > div { overflow: hidden; }
+.bio p { padding-top: 12px; }
+.bio.closed { grid-template-rows: 0fr; visibility: hidden; }
+.more { margin-top: 16px; padding: 9px 16px; border: 2px solid var(--ink); border-radius: 6px; background: none; color: var(--ink); font: 700 1rem/1.4 var(--body); cursor: pointer; }
+.more:hover { background: var(--ink); color: #fff; }
+@media (prefers-reduced-motion: reduce) { .flip-inner, .bio { transition: none; } }
 
 /* Common questions */
 .faq h3 { font-size: 1.25rem; margin-bottom: 6px; }
@@ -184,6 +202,7 @@ canvas[data-drag]:active { cursor: grabbing; }
   .hero .wrap { padding-top: 142px; }
   .strip span { padding: 0 10px 14px; font-size: 1.02rem; }
   .classes, .leaders { grid-template-columns: 1fr; gap: 52px; }
+  .soon { aspect-ratio: auto; padding: 40px 24px; }
   .band .wrap { grid-template-columns: 1fr; gap: 0; }
   .band .words { padding: 24px 0 0; }
   .band .art { height: 270px; margin: 0; }
