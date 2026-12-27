@@ -1,6 +1,7 @@
 .DS_Store
 .vercel
-# Class recordings stay out of the public repo
+# Only the blurred recordings in videos/ go in the public repo
 *.mp4
 *.mov
 *.m4a
+!videos/thermo-class-*.mp4

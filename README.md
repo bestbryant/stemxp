@@ -7,7 +7,7 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `index.html` | Home page and next workshop details |
 | `about.html` | About us |
 | `classes.html` | Class list |
-| `thermodynamics.html` | Thermodynamics course: notes and homework for each class |
+| `thermodynamics.html` | Thermodynamics course: notes, homework and recordings |
 | `leaders.html` | Leader photos and bios |
 | `contact.html` | Contact info and common questions |
 | `404.html` | Shown when a page doesn't exist |
@@ -19,6 +19,7 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `styles.css` | Colors, fonts and layout for every page |
 | `images/` | Pictures |
 | `files/` | Notes and homework PDFs |
+| `videos/` | Class recordings, with students' faces blurred |
 
 ## Editing
 
