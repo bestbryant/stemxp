@@ -7,6 +7,7 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `index.html` | Home page and next workshop details |
 | `about.html` | About us |
 | `classes.html` | Class list |
+| `thermodynamics.html` | Summer 2026 thermodynamics homework |
 | `leaders.html` | Leader photos and bios |
 | `contact.html` | Contact info and common questions |
 | `404.html` | Shown when a page doesn't exist |
@@ -17,6 +18,7 @@ The code for stemxp.org. It is plain HTML and CSS, so there is nothing to instal
 | `vendor/` | three.js, the 3D library (MIT license) |
 | `styles.css` | Colors, fonts and layout for every page |
 | `images/` | Pictures |
+| `files/` | Homework PDFs |
 
 ## Editing
 

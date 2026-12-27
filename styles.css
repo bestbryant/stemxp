@@ -150,6 +150,13 @@ canvas[data-drag]:active { cursor: grabbing; }
 .class details[open] summary::after { content: "\2212"; }
 .class details p { padding-bottom: 18px; }
 
+/* Homework list */
+.files { margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 0; border-top: 1px solid var(--line); }
+.files li:last-child { border-bottom: 1px solid var(--line); }
+.files p { margin-top: 4px; }
+.files .button { flex: none; }
+
 /* Leaders and photos */
 .photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
 .leaders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 36px; align-items: start; }

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thermodynamics | STEM XP</title>
+  <meta name="description" content="Homework from the summer 2026 thermodynamics class, free to download and try.">
+  <meta property="og:title" content="Thermodynamics | STEM XP">
+  <meta property="og:description" content="Homework from the summer 2026 thermodynamics class, free to download and try.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.stemxp.org/thermodynamics">
+  <meta property="og:image" content="https://www.stemxp.org/images/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Jost:wght@600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="sky">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="STEM XP home">STEM <span>XP</span></a>
+      <nav aria-label="Main">
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="leaders.html">Leaders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="band">
+      <div class="wrap">
+        <div class="words">
+          <h1>Thermo&shy;dynamics</h1>
+          <p class="lead">Heat, work, entropy and engines. Bryant Yu taught this class in summer 2026.</p>
+        </div>
+        <div class="art"><img src="images/cradle.webp" alt=""><canvas data-scene="cradle" data-drag aria-hidden="true"></canvas></div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap two">
+        <div class="stack">
+          <h2>Homework</h2>
+          <p>Each set has five problems and goes with one week of the class. They build on each other, so start with Homework 1.</p>
+          <p>Algebra is enough for most of the first set. Later sets use some calculus.</p>
+        </div>
+        <!-- EDIT: to add a homework, put the PDF in the files folder, then copy one <li> block. -->
+        <ul class="files">
+          <li>
+            <div><h3>Homework 1</h3><p>Ideal gases, density, heat capacity and units</p></div>
+            <a class="button plain" href="files/thermo-homework-1.pdf" aria-label="Open Homework 1 (PDF, 1 page, typed)">Open PDF</a>
+          </li>
+          <li>
+            <div><h3>Homework 2</h3><p>Work and heat in P–V cycles, and why C<sub>p</sub> = C<sub>v</sub> + nR</p></div>
+            <a class="button plain" href="files/thermo-homework-2.pdf" aria-label="Open Homework 2 (PDF, 1 page, handwritten)">Open PDF</a>
+          </li>
+          <li>
+            <div><h3>Homework 3</h3><p>Degrees of freedom, molecule speeds, entropy and engine efficiency</p></div>
+            <a class="button plain" href="files/thermo-homework-3.pdf" aria-label="Open Homework 3 (PDF, 2 pages, handwritten)">Open PDF</a>
+          </li>
+          <li>
+            <div><h3>Homework 4</h3><p>Refrigerators, free energy, phase diagrams and the Clausius inequality</p></div>
+            <a class="button plain" href="files/thermo-homework-4.pdf" aria-label="Open Homework 4 (PDF, 2 pages, handwritten)">Open PDF</a>
+          </li>
+          <li>
+            <div><h3>Homework 5</h3><p>Thermal radiation, from heated plates to the temperature of the Earth</p></div>
+            <a class="button plain" href="files/thermo-homework-5.pdf" aria-label="Open Homework 5 (PDF, 1 page, handwritten)">Open PDF</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="logo" href="index.html" aria-label="STEM XP home">STEM <span>XP</span></a>
+        <p>Run by students on the Science Olympiad team at Madison West High School in Madison, Wisconsin.</p>
+        <button id="motion" type="button" hidden>Pause animations</button>
+      </div>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="leaders.html">Leaders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  <script type="module" src="3d.js"></script>
+</body>
+</html>
