@@ -1,6 +1,7 @@
 // Clicking a leader's photo or button opens the full bio and keeps the photo flipped.
 for (const card of document.querySelectorAll('.leader')) {
   const button = card.querySelector('.more'), bio = card.querySelector('.bio');
+  if (!button) continue; // no bio yet
   const show = (open) => {
     card.classList.toggle('open', open);
     bio.classList.toggle('closed', !open);
