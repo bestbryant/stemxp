@@ -44,7 +44,7 @@
     </div>
 
     <section class="section">
-      <!-- EDIT: to add a leader, copy one <article> block and paste it above the "More leaders" box.
+      <!-- EDIT: to add a leader, copy one <article> block and paste it after the last one.
            Change the photos, name, role and bio, and give the bio a new id (id="bio-name" and aria-controls="bio-name").
            Photos go in images/leaders and look best at 800 x 1000. The second photo shows when the card flips.
            If someone has only one photo, use it for both. -->
@@ -107,6 +107,74 @@
           <button class="more" type="button" aria-controls="bio-bryant" hidden>Read full bio</button>
         </article>
 
+        <article class="leader">
+          <div class="flip">
+            <div class="flip-inner">
+              <img src="images/leaders/kaia-kothari.jpg" alt="Kaia Kothari" width="800" height="1000">
+              <img class="back" src="images/leaders/kaia-kothari-2.jpg" alt="" width="800" height="1000">
+            </div>
+          </div>
+          <h2>Kaia Kothari</h2>
+          <p class="role">Lead Coach</p>
+          <p>Kaia Kothari is a sophomore at Madison West High School who is interested in biology and medicine.</p>
+          <div class="bio" id="bio-kaia">
+            <div>
+              <p>She has been competing in Science Olympiad since 7th grade, mainly focusing on chemistry and biology events, and her favorite event is forensics.</p>
+              <p>In her free time, Kaia enjoys reading, listening to music, and cat-sitting!</p>
+            </div>
+          </div>
+          <button class="more" type="button" aria-controls="bio-kaia" hidden>Read full bio</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section new-coaches">
+      <!-- EDIT: new coaches go here. Copy one <article> block, the same way as for the lead coaches above. -->
+      <div class="wrap">
+        <h2>New Coaches</h2>
+        <div class="small-cards">
+          <article class="leader">
+            <div class="flip">
+              <div class="flip-inner">
+                <img src="images/leaders/anmy-tran.jpg" alt="Anmy Tran" width="800" height="1000">
+                <img class="back" src="images/leaders/anmy-tran-2.jpg" alt="" width="800" height="1000">
+              </div>
+            </div>
+            <div>
+              <h3>Anmy Tran</h3>
+              <p class="role">New Coach</p>
+              <p>Anmy Tran is a junior at Madison West High School who is interested in math and chemistry.</p>
+              <div class="bio" id="bio-anmy">
+                <div>
+                  <p>Anmy joined Science Olympiad during her freshman year, and since then, she has earned a nationals medal in Chemistry Lab and is currently a team captain. Outside of Science Olympiad, she is a science bowl, AMC/AIME, and USNCO competitor. Her interest in mathematics also extends beyond competition math as she enjoys exploring deeper ideas.</p>
+                  <p>In her free time, she loves to dance, listen to music, and make fun drinks!</p>
+                </div>
+              </div>
+              <button class="more" type="button" aria-controls="bio-anmy" hidden>Read full bio</button>
+            </div>
+          </article>
+
+          <article class="leader">
+            <div class="flip">
+              <div class="flip-inner">
+                <img src="images/leaders/eric-zhang.jpg" alt="Eric Zhang" width="800" height="1000">
+                <img class="back" src="images/leaders/eric-zhang-2.jpg" alt="" width="800" height="1000">
+              </div>
+            </div>
+            <div>
+              <h3>Eric Zhang</h3>
+              <p class="role">New Coach</p>
+              <p>Eric is a freshman at Madison West High School who loves all things math &amp; science.</p>
+              <div class="bio" id="bio-eric">
+                <div>
+                  <p>He has done Science Olympiad since 8th grade, and currently competes in Astronomy, Chemistry Lab, Designer Genes, and Forensics. Outside of Science Olympiad, Eric also actively participates in the USA Biolympiad, Science Bowl, and math competitions.</p>
+                  <p>In his free time, you can find Eric playing Minecraft or basketball with his friends, or biking around Madison!</p>
+                </div>
+              </div>
+              <button class="more" type="button" aria-controls="bio-eric" hidden>Read full bio</button>
+            </div>
+          </article>
+        </div>
         <div class="soon"><p>More leaders coming soon</p></div>
       </div>
     </section>
